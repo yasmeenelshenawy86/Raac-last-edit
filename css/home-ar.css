@@ -1,0 +1,252 @@
+/* RAAC Arabic Home refinements
+   Load after style.css and home-namespace.css.
+   Requires: <body class="page-home page-home-ar"> */
+
+.page-home-ar {
+  direction: rtl;
+  font-family: var(--body-ar);
+  font-size: 16px;
+}
+.page-home-ar button,
+.page-home-ar .btn,
+.page-home-ar input,
+.page-home-ar textarea,
+.page-home-ar select {
+  font-family: var(--body-ar);
+}
+.page-home-ar h1,
+.page-home-ar h2,
+.page-home-ar h3,
+.page-home-ar h4 {
+  font-family: var(--display-ar);
+  letter-spacing: 0;
+}
+
+.page-home-ar .home-hero-section,
+.page-home-ar .home-stats-section,
+.page-home-ar .home-about-section,
+.page-home-ar .home-services-section,
+.page-home-ar .home-why-section {
+  text-align: right;
+}
+
+/* Hero */
+.page-home-ar .home-hero-section__grid > :first-child {
+  text-align: right;
+}
+.page-home-ar .home-hero-section__title {
+  font-size: clamp(2rem, 3.1vw, 3.65rem);
+  line-height: 1.3;
+  min-height: 0;
+}
+.page-home-ar .home-hero-section__lead {
+  font-size: 16px;
+  line-height: 2;
+  max-width: 560px;
+}
+.page-home-ar .home-hero-section .spec-tag {
+  font-size: 16px;
+  line-height: 1.6;
+  letter-spacing: 0;
+  text-transform: none;
+}
+.page-home-ar .home-hero-section__lead {
+  margin-inline-start: 0;
+  margin-inline-end: 0;
+}
+.page-home-ar .home-hero-section__actions {
+  justify-content: flex-start;
+}
+
+/* Statistics */
+.page-home-ar .home-stat {
+  text-align: right;
+}
+.page-home-ar .home-stat__number {
+  direction: ltr;
+  justify-content: flex-end;
+}
+.page-home-ar .home-stat__label {
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* About: compact Arabic spacing, without changing its content or visual system */
+.page-home-ar .home-about-section {
+  padding-block: 68px;
+}
+.page-home-ar .home-about-section__content,
+.page-home-ar .home-about-section__kicker-content {
+  text-align: right;
+}
+.page-home-ar .home-about-section .spec-tag {
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0;
+  text-transform: none;
+}
+.page-home-ar .home-about-section__content h2 {
+  font-size: clamp(1.85rem, 2.8vw, 2.6rem);
+  line-height: 1.45;
+}
+.page-home-ar .home-about-section__content > p {
+  font-size: 16px;
+  line-height: 2;
+}
+.page-home-ar .home-about-section__kicker-content h3 {
+  font-size: 17px;
+  line-height: 1.6;
+}
+.page-home-ar .home-about-section__kicker-content p {
+  font-size: 14px;
+  line-height: 1.85;
+}
+.page-home-ar .home-about-section__button {
+  font-size: 15px;
+}
+.page-home-ar .home-about-section__kicker {
+  direction: rtl;
+}
+.page-home-ar .home-about-section__number {
+  padding-top: 3px;
+}
+
+/* Section headers */
+.page-home-ar .home-services-section__header,
+.page-home-ar .home-why-section__header {
+  margin-left: 0;
+  margin-right: 15px;
+  text-align: right;
+}
+.page-home-ar .home-services-section__header p {
+  color: #B9C6DC;
+}
+.page-home-ar .home-services-section__header h2,
+.page-home-ar .home-why-section__header h2 {
+  font-size: clamp(1.8rem, 2.5vw, 2.35rem);
+  line-height: 1.45;
+}
+.page-home-ar .home-services-section__header p {
+  font-size: 16px;
+  line-height: 1.95;
+}
+
+/* Services: retain the centered front face, align explanatory content naturally */
+.page-home-ar .home-service-card__front {
+  text-align: center;
+}
+.page-home-ar .home-service-card__back {
+  text-align: right;
+}
+.page-home-ar .home-service-card__front h4 {
+  font-size: 17px;
+  line-height: 1.55;
+}
+.page-home-ar .home-service-card__back h3 {
+  font-size: 18px;
+  line-height: 1.5;
+}
+.page-home-ar .home-service-card__back p {
+  font-size: 14px;
+  line-height: 1.8;
+}
+.page-home-ar .home-service-card__link {
+  font-size: 14px;
+}
+.page-home-ar .home-service-card__link .btn-arrow,
+.page-home-ar .home-about-section__button .btn-arrow {
+  display: inline-block;
+  transform: scaleX(-1);
+}
+.page-home-ar .home-service-card__link:hover .btn-arrow,
+.page-home-ar .home-about-section__button:hover .btn-arrow {
+  transform: scaleX(-1) translateX(3px);
+}
+
+/* Why RAAC */
+.page-home-ar .home-why-card {
+  text-align: right;
+}
+.page-home-ar .home-why-card__top {
+  direction: rtl;
+}
+.page-home-ar .home-why-section .spec-tag {
+  font-size: 16px;
+  letter-spacing: 0;
+  text-transform: none;
+}
+.page-home-ar .home-why-card h3 {
+  font-size: 23px;
+  line-height: 1.5;
+  max-width: 100%;
+}
+.page-home-ar .home-why-card p {
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+/* Keep the CTA deliberately centered in both languages. */
+.page-home-ar .home-cta-section {
+  text-align: center;
+}
+.page-home-ar .home-cta-section .spec-tag {
+  font-size: 16px;
+  letter-spacing: 0;
+  text-transform: none;
+}
+.page-home-ar .home-cta-section h2 {
+  font-size: clamp(1.8rem, 2.8vw, 2.55rem);
+  line-height: 1.5;
+}
+.page-home-ar .home-cta-section p {
+  font-size: 16px;
+  line-height: 1.95;
+}
+
+/* Shared chrome, scoped through the Arabic page root */
+.page-home-ar .navbar .nav-link { font-size: 15px; }
+.page-home-ar .logo-tagline { font-family: var(--font-body); font-size: 10px; }
+.page-home-ar .foot-brand p { font-size: 14px; line-height: 1.9; }
+.page-home-ar .foot-col h3 { font-size: 17px; }
+.page-home-ar .foot-col a,
+.page-home-ar .foot-col li span,
+.page-home-ar .foot-bottom { font-size: 13px; line-height: 1.8; }
+
+@media (max-width: 980px) {
+  .page-home-ar .home-hero-section__media {
+    margin-inline: auto;
+  }
+}
+
+@media (max-width: 600px) {
+  .page-home-ar .home-about-section {
+    padding-block: 55px;
+  }
+  .page-home-ar .home-services-section__header,
+  .page-home-ar .home-why-section__header {
+    margin-right: 0;
+  }
+  .page-home-ar .home-hero-section__actions {
+    justify-content: flex-start;
+  }
+  .page-home-ar .home-hero-section__title {
+    font-size: clamp(1.85rem, 8vw, 2.35rem);
+    line-height: 1.38;
+  }
+  .page-home-ar .home-hero-section__lead,
+  .page-home-ar .home-about-section__content > p,
+  .page-home-ar .home-services-section__header p,
+  .page-home-ar .home-cta-section p {
+    font-size: 15px;
+    line-height: 1.9;
+  }
+  .page-home-ar .home-about-section__content h2,
+  .page-home-ar .home-services-section__header h2,
+  .page-home-ar .home-why-section__header h2,
+  .page-home-ar .home-cta-section h2 {
+    font-size: clamp(1.65rem, 7vw, 2rem);
+    line-height: 1.5;
+  }
+  .page-home-ar .home-why-card h3 { font-size: 21px; }
+  .page-home-ar .navbar .nav-link { font-size: 17px; }
+}
